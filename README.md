@@ -73,10 +73,10 @@ Use AI in stages. During the first month, use it for definitions, questions, and
 
 ## Resources
 
-- roadmap.sh AWS roadmap
-- roadmap.sh Cloud Computing roadmap
-- roadmap.sh Python and Shell/Bash roadmaps
-- roadmap.sh Docker, Terraform, DevOps, Kubernetes, and System Design roadmaps
+- [roadmap.sh AWS roadmap](https://roadmap.sh/aws)
+- [roadmap.sh Cloud Computing roadmap](https://roadmap.sh/cloud-computing)
+- [roadmap.sh Python roadmap](https://roadmap.sh/python) and [Shell/Bash roadmap](https://roadmap.sh/shell-bash)
+- [Docker](https://roadmap.sh/docker), [Terraform](https://roadmap.sh/terraform), [DevOps](https://roadmap.sh/devops), [Kubernetes](https://roadmap.sh/kubernetes), and [System Design](https://roadmap.sh/system-design) roadmaps
 - AWS Skill Builder and official AWS documentation
 - AWS Cloud Quest and Builder Labs
 - AWS Well-Architected Framework

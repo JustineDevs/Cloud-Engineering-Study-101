@@ -1,0 +1,636 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Codex//AWS Road to Cloud Engineering 101//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:AWS Road to Cloud Engineering 101
+BEGIN:VEVENT
+UID:aws-road-101-001@codex
+DTSTART:20261208T190000
+DTEND:20261208T203000
+SUMMARY:AWS Road to Cloud Engineering — W1: Orient and write the ontology map
+DESCRIPTION:Theme: Linux, networking, Git, Python, cloud vocabulary. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-002@codex
+DTSTART:20261209T190000
+DTEND:20261209T203000
+SUMMARY:AWS Road to Cloud Engineering — W1: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: Linux, networking, Git, Python, cloud vocabulary. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-003@codex
+DTSTART:20261210T190000
+DTEND:20261210T203000
+SUMMARY:AWS Road to Cloud Engineering — W1: Implement one atomic Python problem
+DESCRIPTION:Theme: Linux, networking, Git, Python, cloud vocabulary. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-004@codex
+DTSTART:20261211T190000
+DTEND:20261211T203000
+SUMMARY:AWS Road to Cloud Engineering — W1: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: Linux, networking, Git, Python, cloud vocabulary. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-005@codex
+DTSTART:20261212T190000
+DTEND:20261212T203000
+SUMMARY:AWS Road to Cloud Engineering — W1: Write or improve tests and terminal verification
+DESCRIPTION:Theme: Linux, networking, Git, Python, cloud vocabulary. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-006@codex
+DTSTART:20261213T190000
+DTEND:20261213T210000
+SUMMARY:AWS Road to Cloud Engineering — W1: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: Linux, networking, Git, Python, cloud vocabulary. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-007@codex
+DTSTART:20261214T190000
+DTEND:20261214T201500
+SUMMARY:AWS Road to Cloud Engineering — W1: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: Linux, networking, Git, Python, cloud vocabulary. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-008@codex
+DTSTART:20261215T190000
+DTEND:20261215T203000
+SUMMARY:AWS Road to Cloud Engineering — W2: Orient and write the ontology map
+DESCRIPTION:Theme: Python primitives and a tested in-memory Notes API. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-009@codex
+DTSTART:20261216T190000
+DTEND:20261216T203000
+SUMMARY:AWS Road to Cloud Engineering — W2: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: Python primitives and a tested in-memory Notes API. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-010@codex
+DTSTART:20261217T190000
+DTEND:20261217T203000
+SUMMARY:AWS Road to Cloud Engineering — W2: Implement one atomic Python problem
+DESCRIPTION:Theme: Python primitives and a tested in-memory Notes API. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-011@codex
+DTSTART:20261218T190000
+DTEND:20261218T203000
+SUMMARY:AWS Road to Cloud Engineering — W2: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: Python primitives and a tested in-memory Notes API. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-012@codex
+DTSTART:20261219T190000
+DTEND:20261219T203000
+SUMMARY:AWS Road to Cloud Engineering — W2: Write or improve tests and terminal verification
+DESCRIPTION:Theme: Python primitives and a tested in-memory Notes API. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-013@codex
+DTSTART:20261220T190000
+DTEND:20261220T210000
+SUMMARY:AWS Road to Cloud Engineering — W2: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: Python primitives and a tested in-memory Notes API. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-014@codex
+DTSTART:20261221T190000
+DTEND:20261221T201500
+SUMMARY:AWS Road to Cloud Engineering — W2: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: Python primitives and a tested in-memory Notes API. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-015@codex
+DTSTART:20261222T190000
+DTEND:20261222T203000
+SUMMARY:AWS Road to Cloud Engineering — W3: Orient and write the ontology map
+DESCRIPTION:Theme: Docker, ports, environments, reproducible local runs. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-016@codex
+DTSTART:20261223T190000
+DTEND:20261223T203000
+SUMMARY:AWS Road to Cloud Engineering — W3: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: Docker, ports, environments, reproducible local runs. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-017@codex
+DTSTART:20261224T190000
+DTEND:20261224T203000
+SUMMARY:AWS Road to Cloud Engineering — W3: Implement one atomic Python problem
+DESCRIPTION:Theme: Docker, ports, environments, reproducible local runs. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-018@codex
+DTSTART:20261225T190000
+DTEND:20261225T203000
+SUMMARY:AWS Road to Cloud Engineering — W3: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: Docker, ports, environments, reproducible local runs. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-019@codex
+DTSTART:20261226T190000
+DTEND:20261226T203000
+SUMMARY:AWS Road to Cloud Engineering — W3: Write or improve tests and terminal verification
+DESCRIPTION:Theme: Docker, ports, environments, reproducible local runs. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-020@codex
+DTSTART:20261227T190000
+DTEND:20261227T210000
+SUMMARY:AWS Road to Cloud Engineering — W3: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: Docker, ports, environments, reproducible local runs. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-021@codex
+DTSTART:20261228T190000
+DTEND:20261228T201500
+SUMMARY:AWS Road to Cloud Engineering — W3: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: Docker, ports, environments, reproducible local runs. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-022@codex
+DTSTART:20261229T190000
+DTEND:20261229T203000
+SUMMARY:AWS Road to Cloud Engineering — W4: Orient and write the ontology map
+DESCRIPTION:Theme: IAM, S3, EC2, regions, AZs, and billing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-023@codex
+DTSTART:20261230T190000
+DTEND:20261230T203000
+SUMMARY:AWS Road to Cloud Engineering — W4: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: IAM, S3, EC2, regions, AZs, and billing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-024@codex
+DTSTART:20261231T190000
+DTEND:20261231T203000
+SUMMARY:AWS Road to Cloud Engineering — W4: Implement one atomic Python problem
+DESCRIPTION:Theme: IAM, S3, EC2, regions, AZs, and billing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-025@codex
+DTSTART:20270101T190000
+DTEND:20270101T203000
+SUMMARY:AWS Road to Cloud Engineering — W4: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: IAM, S3, EC2, regions, AZs, and billing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-026@codex
+DTSTART:20270102T190000
+DTEND:20270102T203000
+SUMMARY:AWS Road to Cloud Engineering — W4: Write or improve tests and terminal verification
+DESCRIPTION:Theme: IAM, S3, EC2, regions, AZs, and billing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-027@codex
+DTSTART:20270103T190000
+DTEND:20270103T210000
+SUMMARY:AWS Road to Cloud Engineering — W4: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: IAM, S3, EC2, regions, AZs, and billing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-028@codex
+DTSTART:20270104T190000
+DTEND:20270104T201500
+SUMMARY:AWS Road to Cloud Engineering — W4: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: IAM, S3, EC2, regions, AZs, and billing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-029@codex
+DTSTART:20270105T190000
+DTEND:20270105T203000
+SUMMARY:AWS Road to Cloud Engineering — W5: Orient and write the ontology map
+DESCRIPTION:Theme: VPC, subnets, routes, security groups, load balancing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-030@codex
+DTSTART:20270106T190000
+DTEND:20270106T203000
+SUMMARY:AWS Road to Cloud Engineering — W5: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: VPC, subnets, routes, security groups, load balancing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-031@codex
+DTSTART:20270107T190000
+DTEND:20270107T203000
+SUMMARY:AWS Road to Cloud Engineering — W5: Implement one atomic Python problem
+DESCRIPTION:Theme: VPC, subnets, routes, security groups, load balancing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-032@codex
+DTSTART:20270108T190000
+DTEND:20270108T203000
+SUMMARY:AWS Road to Cloud Engineering — W5: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: VPC, subnets, routes, security groups, load balancing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-033@codex
+DTSTART:20270109T190000
+DTEND:20270109T203000
+SUMMARY:AWS Road to Cloud Engineering — W5: Write or improve tests and terminal verification
+DESCRIPTION:Theme: VPC, subnets, routes, security groups, load balancing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-034@codex
+DTSTART:20270110T190000
+DTEND:20270110T210000
+SUMMARY:AWS Road to Cloud Engineering — W5: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: VPC, subnets, routes, security groups, load balancing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-035@codex
+DTSTART:20270111T190000
+DTEND:20270111T201500
+SUMMARY:AWS Road to Cloud Engineering — W5: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: VPC, subnets, routes, security groups, load balancing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-036@codex
+DTSTART:20270112T190000
+DTEND:20270112T203000
+SUMMARY:AWS Road to Cloud Engineering — W6: Orient and write the ontology map
+DESCRIPTION:Theme: DynamoDB/RDS concepts, persistence, backups, restore. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-037@codex
+DTSTART:20270113T190000
+DTEND:20270113T203000
+SUMMARY:AWS Road to Cloud Engineering — W6: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: DynamoDB/RDS concepts, persistence, backups, restore. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-038@codex
+DTSTART:20270114T190000
+DTEND:20270114T203000
+SUMMARY:AWS Road to Cloud Engineering — W6: Implement one atomic Python problem
+DESCRIPTION:Theme: DynamoDB/RDS concepts, persistence, backups, restore. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-039@codex
+DTSTART:20270115T190000
+DTEND:20270115T203000
+SUMMARY:AWS Road to Cloud Engineering — W6: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: DynamoDB/RDS concepts, persistence, backups, restore. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-040@codex
+DTSTART:20270116T190000
+DTEND:20270116T203000
+SUMMARY:AWS Road to Cloud Engineering — W6: Write or improve tests and terminal verification
+DESCRIPTION:Theme: DynamoDB/RDS concepts, persistence, backups, restore. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-041@codex
+DTSTART:20270117T190000
+DTEND:20270117T210000
+SUMMARY:AWS Road to Cloud Engineering — W6: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: DynamoDB/RDS concepts, persistence, backups, restore. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-042@codex
+DTSTART:20270118T190000
+DTEND:20270118T201500
+SUMMARY:AWS Road to Cloud Engineering — W6: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: DynamoDB/RDS concepts, persistence, backups, restore. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-043@codex
+DTSTART:20270119T190000
+DTEND:20270119T203000
+SUMMARY:AWS Road to Cloud Engineering — W7: Orient and write the ontology map
+DESCRIPTION:Theme: Logs, metrics, SLOs, alarms, incident response. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-044@codex
+DTSTART:20270120T190000
+DTEND:20270120T203000
+SUMMARY:AWS Road to Cloud Engineering — W7: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: Logs, metrics, SLOs, alarms, incident response. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-045@codex
+DTSTART:20270121T190000
+DTEND:20270121T203000
+SUMMARY:AWS Road to Cloud Engineering — W7: Implement one atomic Python problem
+DESCRIPTION:Theme: Logs, metrics, SLOs, alarms, incident response. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-046@codex
+DTSTART:20270122T190000
+DTEND:20270122T203000
+SUMMARY:AWS Road to Cloud Engineering — W7: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: Logs, metrics, SLOs, alarms, incident response. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-047@codex
+DTSTART:20270123T190000
+DTEND:20270123T203000
+SUMMARY:AWS Road to Cloud Engineering — W7: Write or improve tests and terminal verification
+DESCRIPTION:Theme: Logs, metrics, SLOs, alarms, incident response. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-048@codex
+DTSTART:20270124T190000
+DTEND:20270124T210000
+SUMMARY:AWS Road to Cloud Engineering — W7: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: Logs, metrics, SLOs, alarms, incident response. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-049@codex
+DTSTART:20270125T190000
+DTEND:20270125T201500
+SUMMARY:AWS Road to Cloud Engineering — W7: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: Logs, metrics, SLOs, alarms, incident response. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-050@codex
+DTSTART:20270126T190000
+DTEND:20270126T203000
+SUMMARY:AWS Road to Cloud Engineering — W8: Orient and write the ontology map
+DESCRIPTION:Theme: Terraform state, modules, drift, destroy/recreate. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-051@codex
+DTSTART:20270127T190000
+DTEND:20270127T203000
+SUMMARY:AWS Road to Cloud Engineering — W8: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: Terraform state, modules, drift, destroy/recreate. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-052@codex
+DTSTART:20270128T190000
+DTEND:20270128T203000
+SUMMARY:AWS Road to Cloud Engineering — W8: Implement one atomic Python problem
+DESCRIPTION:Theme: Terraform state, modules, drift, destroy/recreate. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-053@codex
+DTSTART:20270129T190000
+DTEND:20270129T203000
+SUMMARY:AWS Road to Cloud Engineering — W8: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: Terraform state, modules, drift, destroy/recreate. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-054@codex
+DTSTART:20270130T190000
+DTEND:20270130T203000
+SUMMARY:AWS Road to Cloud Engineering — W8: Write or improve tests and terminal verification
+DESCRIPTION:Theme: Terraform state, modules, drift, destroy/recreate. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-055@codex
+DTSTART:20270131T190000
+DTEND:20270131T210000
+SUMMARY:AWS Road to Cloud Engineering — W8: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: Terraform state, modules, drift, destroy/recreate. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-056@codex
+DTSTART:20270201T190000
+DTEND:20270201T201500
+SUMMARY:AWS Road to Cloud Engineering — W8: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: Terraform state, modules, drift, destroy/recreate. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-057@codex
+DTSTART:20270202T190000
+DTEND:20270202T203000
+SUMMARY:AWS Road to Cloud Engineering — W9: Orient and write the ontology map
+DESCRIPTION:Theme: CI/CD, artifacts, promotion, rollback. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-058@codex
+DTSTART:20270203T190000
+DTEND:20270203T203000
+SUMMARY:AWS Road to Cloud Engineering — W9: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: CI/CD, artifacts, promotion, rollback. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-059@codex
+DTSTART:20270204T190000
+DTEND:20270204T203000
+SUMMARY:AWS Road to Cloud Engineering — W9: Implement one atomic Python problem
+DESCRIPTION:Theme: CI/CD, artifacts, promotion, rollback. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-060@codex
+DTSTART:20270205T190000
+DTEND:20270205T203000
+SUMMARY:AWS Road to Cloud Engineering — W9: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: CI/CD, artifacts, promotion, rollback. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-061@codex
+DTSTART:20270206T190000
+DTEND:20270206T203000
+SUMMARY:AWS Road to Cloud Engineering — W9: Write or improve tests and terminal verification
+DESCRIPTION:Theme: CI/CD, artifacts, promotion, rollback. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-062@codex
+DTSTART:20270207T190000
+DTEND:20270207T210000
+SUMMARY:AWS Road to Cloud Engineering — W9: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: CI/CD, artifacts, promotion, rollback. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-063@codex
+DTSTART:20270208T190000
+DTEND:20270208T201500
+SUMMARY:AWS Road to Cloud Engineering — W9: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: CI/CD, artifacts, promotion, rollback. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-064@codex
+DTSTART:20270209T190000
+DTEND:20270209T203000
+SUMMARY:AWS Road to Cloud Engineering — W10: Orient and write the ontology map
+DESCRIPTION:Theme: Queues, retries, idempotency, scaling. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-065@codex
+DTSTART:20270210T190000
+DTEND:20270210T203000
+SUMMARY:AWS Road to Cloud Engineering — W10: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: Queues, retries, idempotency, scaling. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-066@codex
+DTSTART:20270211T190000
+DTEND:20270211T203000
+SUMMARY:AWS Road to Cloud Engineering — W10: Implement one atomic Python problem
+DESCRIPTION:Theme: Queues, retries, idempotency, scaling. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-067@codex
+DTSTART:20270212T190000
+DTEND:20270212T203000
+SUMMARY:AWS Road to Cloud Engineering — W10: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: Queues, retries, idempotency, scaling. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-068@codex
+DTSTART:20270213T190000
+DTEND:20270213T203000
+SUMMARY:AWS Road to Cloud Engineering — W10: Write or improve tests and terminal verification
+DESCRIPTION:Theme: Queues, retries, idempotency, scaling. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-069@codex
+DTSTART:20270214T190000
+DTEND:20270214T210000
+SUMMARY:AWS Road to Cloud Engineering — W10: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: Queues, retries, idempotency, scaling. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-070@codex
+DTSTART:20270215T190000
+DTEND:20270215T201500
+SUMMARY:AWS Road to Cloud Engineering — W10: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: Queues, retries, idempotency, scaling. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-071@codex
+DTSTART:20270216T190000
+DTEND:20270216T203000
+SUMMARY:AWS Road to Cloud Engineering — W11: Orient and write the ontology map
+DESCRIPTION:Theme: Secrets, encryption, threat modeling, cost. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-072@codex
+DTSTART:20270217T190000
+DTEND:20270217T203000
+SUMMARY:AWS Road to Cloud Engineering — W11: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: Secrets, encryption, threat modeling, cost. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-073@codex
+DTSTART:20270218T190000
+DTEND:20270218T203000
+SUMMARY:AWS Road to Cloud Engineering — W11: Implement one atomic Python problem
+DESCRIPTION:Theme: Secrets, encryption, threat modeling, cost. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-074@codex
+DTSTART:20270219T190000
+DTEND:20270219T203000
+SUMMARY:AWS Road to Cloud Engineering — W11: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: Secrets, encryption, threat modeling, cost. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-075@codex
+DTSTART:20270220T190000
+DTEND:20270220T203000
+SUMMARY:AWS Road to Cloud Engineering — W11: Write or improve tests and terminal verification
+DESCRIPTION:Theme: Secrets, encryption, threat modeling, cost. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-076@codex
+DTSTART:20270221T190000
+DTEND:20270221T210000
+SUMMARY:AWS Road to Cloud Engineering — W11: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: Secrets, encryption, threat modeling, cost. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-077@codex
+DTSTART:20270222T190000
+DTEND:20270222T201500
+SUMMARY:AWS Road to Cloud Engineering — W11: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: Secrets, encryption, threat modeling, cost. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-078@codex
+DTSTART:20270223T190000
+DTEND:20270223T203000
+SUMMARY:AWS Road to Cloud Engineering — W12: Orient and write the ontology map
+DESCRIPTION:Theme: Well-Architected review, system design, load testing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-079@codex
+DTSTART:20270224T190000
+DTEND:20270224T203000
+SUMMARY:AWS Road to Cloud Engineering — W12: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: Well-Architected review, system design, load testing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-080@codex
+DTSTART:20270225T190000
+DTEND:20270225T203000
+SUMMARY:AWS Road to Cloud Engineering — W12: Implement one atomic Python problem
+DESCRIPTION:Theme: Well-Architected review, system design, load testing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-081@codex
+DTSTART:20270226T190000
+DTEND:20270226T203000
+SUMMARY:AWS Road to Cloud Engineering — W12: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: Well-Architected review, system design, load testing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-082@codex
+DTSTART:20270227T190000
+DTEND:20270227T203000
+SUMMARY:AWS Road to Cloud Engineering — W12: Write or improve tests and terminal verification
+DESCRIPTION:Theme: Well-Architected review, system design, load testing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-083@codex
+DTSTART:20270228T190000
+DTEND:20270228T210000
+SUMMARY:AWS Road to Cloud Engineering — W12: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: Well-Architected review, system design, load testing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-084@codex
+DTSTART:20270301T190000
+DTEND:20270301T201500
+SUMMARY:AWS Road to Cloud Engineering — W12: Review, clean up, explain, and record evidence
+DESCRIPTION:Theme: Well-Architected review, system design, load testing. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-085@codex
+DTSTART:20270302T190000
+DTEND:20270302T203000
+SUMMARY:AWS Road to Cloud Engineering — W13: Orient and write the ontology map
+DESCRIPTION:Theme: Capstone demo, portfolio, interview, AI-assisted review. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-086@codex
+DTSTART:20270303T190000
+DTEND:20270303T203000
+SUMMARY:AWS Road to Cloud Engineering — W13: Study one concept and retrieve yesterday's idea
+DESCRIPTION:Theme: Capstone demo, portfolio, interview, AI-assisted review. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-087@codex
+DTSTART:20270304T190000
+DTEND:20270304T203000
+SUMMARY:AWS Road to Cloud Engineering — W13: Implement one atomic Python problem
+DESCRIPTION:Theme: Capstone demo, portfolio, interview, AI-assisted review. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-088@codex
+DTSTART:20270305T190000
+DTEND:20270305T203000
+SUMMARY:AWS Road to Cloud Engineering — W13: Run the local lab and inspect the failure mode
+DESCRIPTION:Theme: Capstone demo, portfolio, interview, AI-assisted review. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-089@codex
+DTSTART:20270306T190000
+DTEND:20270306T203000
+SUMMARY:AWS Road to Cloud Engineering — W13: Write or improve tests and terminal verification
+DESCRIPTION:Theme: Capstone demo, portfolio, interview, AI-assisted review. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-road-101-090@codex
+DTSTART:20270307T190000
+DTEND:20270307T210000
+SUMMARY:AWS Road to Cloud Engineering — W13: Integrate the week's slice into Reliable Notes API
+DESCRIPTION:Theme: Capstone demo, portfolio, interview, AI-assisted review. Use roadmap.sh + AWS official docs + Floci where supported. Produce one artifact, run terminal verification, and log what you can explain without notes.
+END:VEVENT
+END:VCALENDAR
