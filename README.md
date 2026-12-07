@@ -1,5 +1,7 @@
 <h1>Cloud Engineering 101 <a href="https://aws.amazon.com/free/" title="Explore the AWS Free Tier"><img src="docs/assets/aws-logo-contrast.svg" alt="Explore the AWS Free Tier" width="72" style="vertical-align: middle; margin-left: 8px;" /></a></h1>
 
+<a href="https://github.com/JustineDevs/Cloud-Engineering-Study-101" title="Repository visitor counter"><img src="https://visitor-badge.laobi.icu/badge?page_id=JustineDevs.Cloud-Engineering-Study-101" alt="Live repository visitor counter" /></a>
+
 > [!NOTE]
 > **Learner template:** [Create a ready-to-use copy on GitHub](https://github.com/JustineDevs/Cloud-Engineering-101-Learner-Template). Use GitHub’s **Use this template** button to create a separate learner repository with the full curriculum, starter project, tests, check-in template, and calendar included. No setup script is required.
 
