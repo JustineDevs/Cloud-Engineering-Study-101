@@ -207,4 +207,11 @@ When you finish this 90-day challenge, continue with AWS's official learning and
     </td>
     <td>Build on your cloud foundation with responsible AI, generative AI, and machine-learning concepts.</td>
   </tr>
+  <tr>
+    <td><strong>4. Apply</strong></td>
+    <td><a href="https://www.linkedin.com/help/linkedin/answer/a507663">Add your certification badge to LinkedIn</a></td>
+    <td>Use the <a href="https://atoz.amazon/en-us/jobs/teams/amazon-web-services/internships#jobs-search">official AWS jobs and internships search</a> to find cloud roles that match your projects, skills, and experience.</td>
+  </tr>
 </table>
+
+The badge helps show verified learning on your profile. When applying, also include your working project, GitHub repository, practical evidence, and a short explanation of what you built and operated.
