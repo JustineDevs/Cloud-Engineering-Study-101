@@ -175,6 +175,30 @@ The related roadmap tabs currently show the following progress:
 | Data Structures and Algorithms | 5/107 |
 | LeetCode | 3/142 |
 
+## What an AWS cloud internship can look like
+
+If you are studying cloud computing and wondering what to expect from an AWS internship—whether at AWS directly or at a company running on AWS—this is a practical view of the work. The exact role varies by team, but these are common responsibilities and learning activities.
+
+### Core responsibilities
+
+- **Cloud automation and scripting:** Write Python or Bash scripts and use AWS Lambda to automate routine infrastructure tasks and resource cleanups.
+- **Infrastructure as code:** Assist with building and deploying cloud resources using AWS CloudFormation or Terraform.
+- **Monitoring and troubleshooting:** Set up CloudWatch dashboards and alerts, then help senior engineers investigate logs and system issues.
+- **Cost and security optimization:** Review IAM policies for least-privilege access and identify idle resources to help control cloud spending.
+
+### A typical daily routine
+
+- **Morning standup:** Align with your team and mentor on daily targets, tasks, and blockers.
+- **Hands-on development:** Build assigned features, write code, improve automation, or work on an intern capstone project.
+- **Study and certification time:** Learn consistently and prepare for certifications such as the AWS Certified Solutions Architect–Associate.
+- **Mentorship and code reviews:** Pair with cloud engineers to review pull requests, troubleshoot incidents, and discuss architecture designs.
+
+### Essential skills to get started
+
+- A working understanding of core AWS services such as **EC2, S3, IAM, VPC, and Lambda**.
+- Hands-on practice with the Linux command line and Git version control.
+- A problem-solving mindset, clear written communication, and a willingness to ask questions.
+
 ## When you are finished
 
 The project is complete when you can build it from a clean checkout, explain its request and identity paths, show automated checks, recover from a seeded failure, explain its cost and security choices, and reproduce the setup from code.
