@@ -180,3 +180,31 @@ The related roadmap tabs currently show the following progress:
 The project is complete when you can build it from a clean checkout, explain its request and identity paths, show automated checks, recover from a seeded failure, explain its cost and security choices, and reproduce the setup from code.
 
 Keep the work in small commits. A daily check-in commit can be as simple as `study: complete module 01 activity`. Record decisions and unfinished items in [`notes/`](notes/).
+
+## Continue after this challenge
+
+When you finish this 90-day challenge, continue with AWS's official learning and certification path. The challenge gives you practical foundations; the next step is structured exam preparation and certification.
+
+<table>
+  <tr>
+    <td><strong>1. Learn</strong></td>
+    <td><a href="https://aws.amazon.com/training/learn-about/cloud-practitioner/">AWS Cloud Practitioner learning path</a></td>
+    <td>Build foundational AWS knowledge and prepare for the entry-level certification.</td>
+  </tr>
+  <tr>
+    <td><strong>2. Certify</strong></td>
+    <td>
+      <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/">AWS Certified Cloud Practitioner</a><br>
+      <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/certification/approved/images/certification-badges/clf-badge-resized.af6428258905cc1838aa186fb6c543c3a026694c.png" alt="AWS Certified Cloud Practitioner badge" width="96"></a>
+    </td>
+    <td>Validate your understanding of AWS cloud concepts, services, security, billing, and support.</td>
+  </tr>
+  <tr>
+    <td><strong>3. Extend</strong></td>
+    <td>
+      <a href="https://aws.amazon.com/certification/certified-ai-practitioner/">AWS Certified AI Practitioner</a><br>
+      <a href="https://aws.amazon.com/certification/certified-ai-practitioner/"><img src="https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/certification/approved/images/certification-badges/aif-badge-resized.cdc2da1ba5c67a42174066a8783f07de9b103537.png" alt="AWS Certified AI Practitioner badge" width="96"></a>
+    </td>
+    <td>Build on your cloud foundation with responsible AI, generative AI, and machine-learning concepts.</td>
+  </tr>
+</table>
