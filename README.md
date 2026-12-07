@@ -1,22 +1,41 @@
 # Cloud Engineering 101
 
-## AWS study project
+## A beginner-friendly AWS study project
 
-This project is a 90-day study plan for learning cloud engineering with AWS. It uses one practical project, a small Notes API, to connect the ideas in the study materials.
+This is a guided 90-day practice plan for learning how cloud applications work. You will build one small Notes API and improve it a little at a time. You do not need to understand every AWS term before you start.
+
+The basic pattern is simple:
+
+1. Learn one small idea.
+2. Try it on your computer.
+3. Check that it works.
+4. Write down what you learned.
+
+The detailed course files are underneath this page. You can use them one session at a time.
+
+The default language for curriculum, Exercode materials, activities, and check-ins is English.
 
 The plan starts with Python, Linux, networking, and Git. It then moves through Docker, AWS services, Terraform, CI/CD, observability, security, and system design.
 
 ## Start here
 
+If this is your first visit, use these links in order:
+
 | Step | File or folder | Purpose |
 |---:|---|---|
-| 1 | [`curriculum/curriculum.md`](curriculum/curriculum.md) | Read the full plan and weekly outcomes |
-| 2 | [`calendar/aws-road-to-cloud-engineering-101.ics`](calendar/aws-road-to-cloud-engineering-101.ics) | Import 90 study sessions into Google Calendar |
-| 3 | [`verification/verify_challenge.py`](verification/verify_challenge.py) | Run the terminal verification example |
-| 4 | `projects/` | Keep code, labs, and project notes here |
-| 5 | `notes/` | Keep daily logs, decisions, and review notes here |
+| 1 | [`curriculum/activities/README.md`](curriculum/activities/README.md) | Read how one study session works |
+| 2 | [`curriculum/activities/M00-account-safety.md`](curriculum/activities/M00-account-safety.md) | Begin with computer and AWS account safety |
+| 3 | [`curriculum/curriculum.md`](curriculum/curriculum.md) | See the full 13-week plan |
+| 4 | [`notes/check-ins/TEMPLATE.md`](notes/check-ins/TEMPLATE.md) | Copy this file for your daily check-in |
+| 5 | [`curriculum/exercode/README.md`](curriculum/exercode/README.md) | Learn what the optional interactive lessons are |
+| 6 | [`calendar/aws-road-to-cloud-engineering-101.ics`](calendar/aws-road-to-cloud-engineering-101.ics) | Use the prepared study schedule |
+| 7 | [`verification/verify_challenge.py`](verification/verify_challenge.py) | See an example of an automatic check |
+| 8 | [`projects/reliable-notes-api/`](projects/reliable-notes-api/) | Run the working Notes API project |
+| 9 | [`notes/`](notes/) | Keep your daily notes here |
 
-## Project goal
+You only need the first two links for your first session.
+
+## What you are building
 
 Build and explain a Notes API that can be:
 
@@ -27,9 +46,39 @@ Build and explain a Notes API that can be:
 - secured with least-privilege access; and
 - restored after a simple failure.
 
-Floci is the preferred local AWS emulator where it supports the service being studied. Use a real AWS account only with billing alerts, cleanup steps, and a clear limit on resource use.
+The practice application is a small Notes API. An API is a program that receives a request and sends back a response. You will first run it on your computer, then make it look more like a cloud application.
 
-## 12-week outline
+Floci is the preferred local AWS emulator where it supports the service being studied. It lets you practice without immediately creating paid AWS resources. Use a real AWS account only with billing alerts, cleanup steps, and a clear spending limit.
+
+## What the words mean
+
+| Word | Plain meaning |
+|---|---|
+| Cloud engineering | Building and operating applications on computers reached through the internet |
+| AWS | Amazon's collection of cloud services |
+| API | A set of requests and responses that lets programs talk to each other |
+| Container | A packaged way to run an application with the files it needs |
+| Terraform | Text files that describe cloud resources so they can be created consistently |
+| Floci | A local tool for practicing some AWS-style tasks without using the real AWS service |
+| Activity | One guided practice task |
+| Assessment | A check that shows what you can do |
+| Exercode | An optional interactive lesson and coding-exercise format; it is not AWS |
+
+## What one study session looks like
+
+For a normal session, open the activity file for the current module and work through these parts:
+
+| Part | Your job |
+|---|---|
+| Understand | Read the short explanation and say what you expect to happen |
+| Try | Follow the smallest example or write the first version yourself |
+| Check | Run the provided test or verification script |
+| Explain | Describe what happened in your own words |
+| Record | Copy [`notes/check-ins/TEMPLATE.md`](notes/check-ins/TEMPLATE.md), fill it in, and commit it |
+
+If you get stuck, use the next hint in the activity. A hint is part of the learning process. It is not a failure.
+
+## 13-week outline
 
 | Weeks | Focus | Project result |
 |---:|---|---|
@@ -43,14 +92,37 @@ Floci is the preferred local AWS emulator where it supports the service being st
 
 Week 13 is used for the final demo, portfolio notes, interview practice, and review.
 
+## How the folders fit together
+
+The project separates curriculum design from course delivery:
+
+| Directory | Purpose |
+|---|---|
+| [`curriculum/learning-objectives/`](curriculum/learning-objectives/) | Individual, clickable learning objectives and evidence |
+| [`curriculum/content-and-subjects/`](curriculum/content-and-subjects/) | Concepts, services, and technical subjects |
+| [`curriculum/teaching-methods/`](curriculum/teaching-methods/) | Scaffolded learning cycle and tutoring methods |
+| [`curriculum/assessments/`](curriculum/assessments/) | Rubrics, weekly records, and final assessment |
+| [`curriculum/activities/`](curriculum/activities/) | Detailed Diagnose, Scaffold, Practice, and Transfer activities |
+| [`curriculum/ontology/`](curriculum/ontology/) | The formal map connecting goals, topics, activities, and evidence |
+| [`curriculum/scaffolding/`](curriculum/scaffolding/) | What help to use when you are stuck |
+| [`curriculum/exercode/`](curriculum/exercode/) | Optional interactive lessons and auto-checked coding problems |
+| [`curriculum/gaps-and-improvements.md`](curriculum/gaps-and-improvements.md) | Coverage review and additions based on expert guidance |
+| [`projects/reliable-notes-api/`](projects/reliable-notes-api/) | The runnable application used for hands-on work |
+| [`scripts/`](scripts/) | Calendar, learner-workspace, and link-checking tools |
+| [Learner GitHub template](https://github.com/JustineDevs/Cloud-Engineering-101-Learner-Template) | Create a separate learner repository with GitHub's **Use this template** button |
+
+You do not need to open every folder at once. The activity file is the normal starting point. The other folders explain or support the activity when you need them.
+
+Each activity tells you what to know first, what to do, what to save, and how to check it. A smaller AI model can help with simple definitions and hints. A larger model is reserved for repeated confusion, architecture, security, cost, and final review. Read [the model-help guide](curriculum/scaffolding/README.md) when you begin using AI.
+
 ## Daily study loop
 
 Each weekday session takes about 90 minutes. Saturday is an integration session of about two hours. Sunday is a shorter review session.
 
-1. Recall the previous session without looking at notes.
-2. Study one bounded concept.
+1. Remember yesterday's idea without looking at your notes.
+2. Study one small concept.
 3. Build or change one small part of the project.
-4. Run tests and the terminal verification script.
+4. Run the check.
 5. Write down what worked, what failed, and what remains unclear.
 
 ## Challenge format
@@ -67,9 +139,9 @@ Each coding problem should include:
 
 The first implementation should use simple Python structures such as lists, dictionaries, sets, loops, sorting, and exceptions. After that, connect the same idea to an AWS service or deployment task.
 
-## AI use
+## Using AI safely
 
-Use AI in stages. During the first month, use it for definitions, questions, and feedback on explanations. Later, use it for hints, test cases, Terraform review, security review, and incident simulations. Read every generated change and keep the final design decisions in your own notes.
+Use AI in stages. During the first month, ask for definitions, questions, and feedback on your explanations. Later, ask for hints, test cases, Terraform review, security review, and incident simulations. Read every suggested change. Do not paste credentials or secrets into an AI tool. Keep your final decisions in your own notes. Follow the [model-help guide](curriculum/scaffolding/README.md) before switching from a smaller to a larger model.
 
 ## Resources
 
@@ -100,8 +172,8 @@ The related roadmap tabs currently show the following progress:
 | Data Structures and Algorithms | 5/107 |
 | LeetCode | 3/142 |
 
-## Completion check
+## When you are finished
 
 The project is complete when you can build it from a clean checkout, explain its request and identity paths, show automated checks, recover from a seeded failure, explain its cost and security choices, and reproduce the setup from code.
 
-Keep the work in small commits. Record decisions and unfinished items in `notes/`.
+Keep the work in small commits. A daily check-in commit can be as simple as `study: complete module 01 activity`. Record decisions and unfinished items in [`notes/`](notes/).

@@ -23,3 +23,15 @@ None.
 ## Next step
 
 What will I do next session?
+
+## Adaptive record
+
+Activity stage: Diagnose / Scaffold / Practice / Transfer
+
+Hint level used: 0–5
+
+Model tier used: smaller / larger / none
+
+Model suggestion: accepted / changed / rejected / not applicable
+
+Next adaptive step:

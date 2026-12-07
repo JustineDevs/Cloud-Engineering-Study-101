@@ -1,0 +1,49 @@
+name: 'Cloud Engineering 101: AWS'
+description: A scaffolded beginner course that builds, verifies, operates, and explains a small AWS-shaped Notes API.
+author: Cloud Engineering 101
+isPublic: false
+availableLanguageIds:
+  - python
+lectures:
+  - id: 01_account-safety
+    name: Account safety and Console orientation
+    description: Identify account boundaries, Regions, identities, cost risks, and cleanup evidence.
+  - id: 02_request-flow
+    name: Linux, networking, Git, and HTTP
+    description: Trace and verify a request from a client to a local process.
+  - id: 03_python-problem-solving
+    name: Python and atomic problem solving
+    description: Use Python primitives, contracts, tests, and terminal verification.
+  - id: 04_docker
+    name: Docker and reproducible execution
+    description: Package and verify the service with explicit runtime configuration.
+  - id: 05_aws-services-and-iam
+    name: AWS services and IAM
+    description: Select services and test least-privilege access.
+  - id: 06_vpc-and-networking
+    name: VPC and traffic paths
+    description: Design and diagnose public and private network paths.
+  - id: 07_data-and-recovery
+    name: Data and recovery
+    description: Choose storage and prove backup and restore behavior.
+  - id: 08_observability
+    name: Observability and incidents
+    description: Detect, diagnose, recover from, and document a failure.
+  - id: 09_terraform
+    name: Terraform and infrastructure as code
+    description: Plan, apply, inspect, change, and destroy infrastructure from code.
+  - id: 10_cicd
+    name: CI/CD and release safety
+    description: Test, package, deploy, verify, and roll back a release.
+  - id: 11_queues-and-scaling
+    name: Queues, retries, and scaling
+    description: Build an idempotent worker and reason about duplicate delivery.
+  - id: 12_security-and-cost
+    name: Security, secrets, audit, and cost
+    description: Identify unsafe choices and prove corrective controls.
+  - id: 13_architecture-review
+    name: Production-shaped architecture
+    description: Review reliability, security, performance, cost, and sustainability trade-offs.
+  - id: 14_capstone
+    name: Capstone and communication
+    description: Build, operate, explain, and defend the Reliable Notes API.

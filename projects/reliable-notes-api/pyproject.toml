@@ -1,0 +1,9 @@
+[project]
+name = "reliable-notes-api"
+version = "0.1.0"
+description = "A small standard-library Notes API for Cloud Engineering 101"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,7 @@
+{
+  "name": "cloud-engineering-101-materials",
+  "private": true,
+  "devDependencies": {
+    "@exercode/problem-utils": "5.2.5"
+  }
+}

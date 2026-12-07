@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+.omx/
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+.env
+.env.*
+!.env.example
+learner-workspace/

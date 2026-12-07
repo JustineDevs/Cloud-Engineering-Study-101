@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "generate-course-materials": {
+      "commit": "be6252741062559dd0f2bc47d375f5de84e05d8b",
+      "computedHash": "46365f3aa6976259ba3bef7d8d6359de57fd350616371d9779e9d9be8e3f0cd1",
+      "skillPath": "skills/generate-course-materials/SKILL.md",
+      "source": "WillBooster/exercode-problem-utils",
+      "sourceType": "github"
+    },
+    "generate-judge-problems": {
+      "commit": "be6252741062559dd0f2bc47d375f5de84e05d8b",
+      "computedHash": "2e3a33c9ba724bdf3941e063b864bce64dbe19e33db4746b7cdb8b194ad955ff",
+      "skillPath": "skills/generate-judge-problems/SKILL.md",
+      "source": "WillBooster/exercode-problem-utils",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

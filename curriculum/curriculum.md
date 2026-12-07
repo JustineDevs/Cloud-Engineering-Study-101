@@ -1,24 +1,32 @@
 # Road to Cloud Engineering 101 — AWS
 
+This page is the full course map. If you are new, start with the [beginner activity guide](activities/README.md) instead of reading this whole page at once.
+
 ## Target outcome
 
-In 12 weeks, build and explain a small, secure, observable AWS-style platform: a Python service packaged with Docker, deployed with Terraform, fronted by a load balancer, backed by managed storage, monitored, and delivered through CI/CD. The goal is working engineering judgment—not memorizing 116 roadmap nodes.
+In 13 weeks, build and explain a small, secure, observable AWS-style platform: a Python service packaged with Docker, deployed with Terraform, fronted by a load balancer, backed by managed storage, monitored, and delivered through CI/CD. The goal is working engineering judgment—not memorizing 116 roadmap nodes.
 
 Start date: 2026-12-08  
 Duration: 90 days / 13 weeks  
 Cadence: 90 minutes weekdays; 2 hours Saturday; 60–90 minutes Sunday review  
 Primary lab: Floci/local emulation when supported; AWS Free Tier only after budgets, cleanup, and least-privilege controls are in place.
 
-## Learning architecture
+## How the course is organized
 
-Each learning unit has four parts:
+Each learning unit has four parts. Together they answer four simple questions:
 
-1. **Learning objective** — what you can explain or do without notes.
-2. **Content and subject** — one tightly bounded concept, usually from the AWS, roadmap.sh, or official documentation resources.
-3. **Teaching method** — retrieve, model, build, break, repair, and explain.
-4. **Assessment** — a terminal-verifiable artifact plus a short oral/written explanation and a design trade-off.
+1. **Learning objective** — What should you be able to do?
+2. **Content and subject** — What idea or AWS service are you studying?
+3. **Teaching method** — How will you learn it? Usually by trying, checking, breaking, repairing, and explaining.
+4. **Assessment** — What small piece of work proves that you learned it?
 
 Each day follows the same loop: 15 min retrieval, 20 min concept, 40 min build/challenge, 10 min verification, 5 min log. Saturdays are integration builds; Sundays are review, cleanup, and planning.
+
+The detailed activity layer is in [`curriculum/activities/`](activities/README.md). Every weekly module is scaffolded as Diagnose, Scaffold, Practice, and Transfer. The learner chooses a support, standard, or extension path from retrieval, verification, and explanation evidence. This makes the course adaptive without allowing a learner to skip an unverified prerequisite.
+
+The hands-on artifact is the [Reliable Notes API](../projects/reliable-notes-api/). The [curriculum audit](gaps-and-improvements.md) records the missing practical pieces added after comparing the course with AWS CloudOps, Well-Architected, SRE, OWASP, and delivery guidance.
+
+The [activity manifest](activities/activity-manifest.md) is the coverage index. The [curriculum ontology](ontology/README.md) connects objectives, subjects, activities, artifacts, assessments, resources, prerequisites, and schedule blocks. The [model-routing policy](scaffolding/README.md) uses a smaller model for frequent bounded tutoring and a larger model for repeated failure, high-risk changes, cross-module design, and final assessment.
 
 ## Experiential / hyper-project structure
 
