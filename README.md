@@ -1,5 +1,7 @@
 # Cloud Engineering 101
 
+> **Learner template:** [Create a ready-to-use copy on GitHub](https://github.com/JustineDevs/Cloud-Engineering-101-Learner-Template). Use GitHub’s **Use this template** button to create a separate learner repository with the full curriculum, starter project, tests, check-in template, and calendar included. No setup script is required.
+
 ## A beginner-friendly AWS study project
 
 This is a guided 90-day practice plan for learning how cloud applications work. You will build one small Notes API and improve it a little at a time. You do not need to understand every AWS term before you start.
