@@ -1,4 +1,4 @@
-<h1>Cloud Engineering 101 <img src="docs/assets/aws-logo-contrast.svg" alt="AWS" width="72" style="vertical-align: middle; margin-left: 8px;" /></h1>
+<h1>Cloud Engineering 101 <a href="https://signin.aws.amazon.com/signin" title="Sign in to the AWS Management Console"><img src="docs/assets/aws-logo-contrast.svg" alt="Sign in to AWS" width="72" style="vertical-align: middle; margin-left: 8px;" /></a></h1>
 
 > [!NOTE]
 > **Learner template:** [Create a ready-to-use copy on GitHub](https://github.com/JustineDevs/Cloud-Engineering-101-Learner-Template). Use GitHub’s **Use this template** button to create a separate learner repository with the full curriculum, starter project, tests, check-in template, and calendar included. No setup script is required.
