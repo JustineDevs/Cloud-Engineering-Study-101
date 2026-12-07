@@ -199,6 +199,8 @@ If you are studying cloud computing and wondering what to expect from an AWS int
 - Hands-on practice with the Linux command line and Git version control.
 - A problem-solving mindset, clear written communication, and a willingness to ask questions.
 
+Use the detailed [AWS cloud internship and interview guide](curriculum/career/aws-cloud-internship-interview-guide.md) to practise the reported interview topics, networking layers, Linux troubleshooting, AWS service explanations, and behavioral STAR stories.
+
 ## When you are finished
 
 The project is complete when you can build it from a clean checkout, explain its request and identity paths, show automated checks, recover from a seeded failure, explain its cost and security choices, and reproduce the setup from code.
